@@ -1,0 +1,17 @@
+{
+ "rows_in_file": 2182,
+ "unique_contracts": 2167,
+ "repeated_rows": 15,
+ "tags_total": 3361,
+ "tags_outside_eight_classes": 1,
+ "annotated_lines_distinct": 3325,
+ "beyond_end_of_file": 15,
+ "on_blank_or_comment": 30,
+ "on_candidate_lines": 3280,
+ "contracts_with_annotated_candidate_line": 1517,
+ "contracts_without": 650,
+ "gpt_contracts": 533,
+ "gpt_findings_unlocatable": 157,
+ "gpt_contracts_with_gold_or_finding": 476,
+ "gpt_contracts_without_gold_or_finding": 57
+}

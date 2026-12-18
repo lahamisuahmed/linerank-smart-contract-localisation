@@ -5,3 +5,5 @@ results_smoke/
 run_log.txt
 run_err.txt
 paper/
+sub_log.txt
+sub_err.txt
