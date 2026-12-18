@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+results/ck_*.npy
+results_smoke/
+run_log.txt
+run_err.txt
+paper/

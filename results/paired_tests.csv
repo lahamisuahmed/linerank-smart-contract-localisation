@@ -1,0 +1,23 @@
+comparison,measure,scope,diff,lo,hi,established
+LineRank vs Keyword rules,top5,eight classes,0.30713890426120644,0.28610957387935804,0.3292750415052573,True
+LineRank vs Keyword rules,top5,any vulnerability,0.5669083717864206,0.5411832564271588,0.5932762030323006,True
+LineRank vs Keyword rules,rr,eight classes,0.41124901586352103,0.39173183900064656,0.4309566031527141,True
+LineRank vs Keyword rules,rr,any vulnerability,0.524871327548824,0.5073792589185793,0.541135066213249,True
+LineRank vs Random ranking,top5,eight classes,0.820136805338103,0.8080043824034621,0.8323912981855685,True
+LineRank vs Random ranking,top5,any vulnerability,0.8058297153194213,0.7929236386659683,0.8186728707808342,True
+LineRank vs Random ranking,rr,eight classes,0.7592452739838259,0.7459009006898344,0.7728789026223628,True
+LineRank vs Random ranking,rr,any vulnerability,0.6407088860004697,0.6245337707743285,0.656829240574324,True
+LineRank vs w/o structural features,top5,eight classes,0.00387382401770891,-0.003320420586607637,0.010514665190924184,False
+LineRank vs w/o structural features,top5,any vulnerability,0.0013183915622940012,-0.007926829268292683,0.01120632827949901,False
+LineRank vs w/o structural features,rr,eight classes,0.014588868647964026,0.006116965639958526,0.022290468879355894,True
+LineRank vs w/o structural features,rr,any vulnerability,-0.08499378279962724,-0.10092583366085714,-0.06956318976937746,True
+"LineRank vs w/o context (window, function header)",top5,eight classes,0.13558384061981185,0.1200885445489762,0.15218594355285003,True
+"LineRank vs w/o context (window, function header)",top5,any vulnerability,0.0006591957811470006,-0.004614370468029005,0.0065919578114700065,False
+"LineRank vs w/o context (window, function header)",rr,eight classes,0.12546824978810472,0.11148586121022884,0.14066267032699656,True
+"LineRank vs w/o context (window, function header)",rr,any vulnerability,-0.0009478757836813394,-0.007995767223705028,0.005965521634659679,False
+LineRank vs line tokens only,top5,eight classes,0.013281682346430549,0.00387382401770891,0.02213613724405091,True
+LineRank vs line tokens only,top5,any vulnerability,0.025049439683586024,0.013183915622940013,0.037574159525379035,True
+LineRank vs line tokens only,rr,eight classes,0.1410131770403752,0.12622309535373516,0.15622836524249128,True
+LineRank vs line tokens only,rr,any vulnerability,0.08786387120810665,0.07467519686012816,0.10172989611340168,True
+LineRank (same budget) vs GPT-4o,line F1,any vulnerability,0.1929595827900912,0.15414515716841296,0.23368527797153008,True
+LineRank (same budget) vs GPT-4o,line F1,class-matched,0.07055805003207188,0.042835332517339876,0.09994212917220438,True

@@ -1,0 +1,28 @@
+{
+ "contracts": 2167,
+ "groups": 1021,
+ "candidate_lines": 307452,
+ "labelled_lines": 3325,
+ "labelled_on_blank_or_comment": 30,
+ "gpt_contracts": 533,
+ "gpt_unlocatable": 157,
+ "positives_per_class": {
+  "access_control": 90,
+  "arithmetic": 1377,
+  "denial_service": 250,
+  "reentrancy": 90,
+  "unchecked_low_calls": 568,
+  "bad_randomness": 38,
+  "front_running": 16,
+  "time_manipulation": 877,
+  "any": 3280
+ },
+ "seconds": 151.2952423095703,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "folds": 5,
+ "neg_rate": 0.25
+}

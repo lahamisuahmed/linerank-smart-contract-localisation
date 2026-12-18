@@ -1,0 +1,10 @@
+cls,top_features
+access_control,win:W_public W_{ (+2.48); win:W_) W_payable (+1.93); head:F_public F_{ (+1.62); tok:) <= (+1.52); tok:<= ID (+1.41); win:W_function W_( (+1.41); win:W_payable W_{ (+1.34); win:W_NUM W_; (+1.32)
+arithmetic,tok:[ address (+3.22); tok:) ] (+2.87); win:W_] W_- (+2.75); tok:ID -= (+2.60); tok:ID ID (+2.36); tok:+= value (+2.30); tok:+= ID (+2.17); win:W_-= W_value (+2.10)
+denial_service,head:F_address F_[ (+1.78); win:W_; W_uint256 (+1.55); win:W_+= W_NUM (+1.53); tok:timestamp >= (+1.37); tok:[ ] (+1.36); tok:throw (+1.32); tok:throw ; (+1.32); win:W_) W_{ (+1.31)
+reentrancy,"tok:call . (+2.83); head:F_, F_) (+2.40); tok:. call (+2.39); tok:call (+2.35); tok:) ( (+1.82); tok:else (+1.51); tok:gas ) (+1.45); win:W_+= W_NUM (+1.38)"
+unchecked_low_calls,tok:call (+3.65); tok:. call (+2.63); tok:. send (+2.57); tok:send ( (+2.56); tok:send (+2.54); tok:call ( (+2.28); win:W_. W_send (+2.03); win:W_send W_( (+2.02)
+bad_randomness,head:F_constant F_private (+1.42); head:F_function F_rand (+1.22); head:F_rand F_( (+1.22); tok:% (+1.18); head:F_rand (+1.16); tok:. blockhash (+1.09); tok:= block (+1.05); tok:) % (+0.99)
+front_running,head:F_uint F_number (+1.57); win:W_) W_throw (+1.48); win:W_!= (+1.35); head:F_number F_) (+1.26); head:F_number (+1.24); win:W_value W_!= (+1.22); tok:) == (+1.21); tok:value < (+1.16)
+time_manipulation,tok:> ID (+3.88); head:F_internal F_onlyowner (+3.26); tok:) <= (+3.20); win:W_{ W_&& (+3.17); win:W_return W_NUM (+2.66); win:W_now (+2.41); tok:timestamp > (+2.14); win:W_internal W_onlyowner (+2.04)
+any,tok:call (+4.70); tok:[ address (+4.69); tok:. call (+3.79); win:W_] W_- (+3.46); tok:ID -= (+3.46); win:W_{ W_&& (+3.34); tok:call . (+3.28); tok:+= (+3.17)
